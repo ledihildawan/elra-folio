@@ -65,7 +65,7 @@ import '@fontsource/lobster/400.css'
           {
             title: "Garden Tote",
             tag: "Fashion",
-            img: "/images/portfolio-1.jpg",
+            img: "images/portfolio-1.jpg",
             bg: "linear-gradient(155deg,#6e674d 0%,#2f3a29 100%)",
             desc: "Beige overshirt, dark trousers, and crimson tote styled in the garden."
           },
@@ -151,7 +151,7 @@ import '@fontsource/lobster/400.css'
           {
             title: "Urban Walk",
             tag: "Lifestyle",
-            img: "/images/portfolio-2.jpg",
+            img: "images/portfolio-2.jpg",
             bg: "linear-gradient(160deg,#6e8a62 0%,#354233 100%)",
             desc: "Golden-hour candid portrait shot for clean modern lifestyle branding."
           }
