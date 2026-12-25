@@ -19,14 +19,14 @@
         --font-label: "Montserrat", sans-serif;
         --font-body: "DM Sans", system-ui, sans-serif;
 
-        --text-hero-script: clamp(4.2rem, 12vw, 9.5rem);
-        --text-hero-sub: clamp(1.125rem, 2.8vw, 2.25rem);
-        --text-display-xl: clamp(2.35rem, 5.2vw, 4.5rem);
-        --text-display-sub: clamp(0.95rem, 1.5vw, 1.25rem);
-        --text-platform-label: clamp(0.8rem, 1.15vw, 1rem);
-        --text-heading-sm: clamp(0.95rem, 1.35vw, 1.2rem);
-        --text-body: clamp(0.9375rem, 1.08vw, 1.0625rem);
-        --text-meta: clamp(0.6875rem, 0.8vw, 0.75rem);
+        --text-hero-script: clamp(4.2rem, 12cqi, 9.5rem);
+        --text-hero-sub: clamp(1.125rem, 2.8cqi, 2.25rem);
+        --text-display-xl: clamp(2.35rem, 5.2cqi, 4.5rem);
+        --text-display-sub: clamp(0.95rem, 1.5cqi, 1.25rem);
+        --text-platform-label: clamp(0.8rem, 1.15cqi, 1rem);
+        --text-heading-sm: clamp(0.95rem, 1.35cqi, 1.2rem);
+        --text-body: clamp(0.9375rem, 1.08cqi, 1.0625rem);
+        --text-meta: clamp(0.6875rem, 0.8cqi, 0.75rem);
 
         --weight-regular: 400;
         --weight-medium: 500;
@@ -58,17 +58,17 @@
         --gap-inline-sm: var(--space-3);
         --gap-stack-sm: var(--space-4);
         --gap-stack-md: var(--space-6);
-        --gap-grid: clamp(1.75rem, 4.5vw, 4rem);
-        --gap-gallery-sm: clamp(0.5rem, 1.1vw, 0.85rem);
-        --gap-gallery-md: clamp(0.75rem, 1.5vw, 1.25rem);
-        --deck-max-width: 75rem; --frame-inset: clamp(0.75rem, 2.3%, 2rem); --section-pad-y: clamp(2rem, 4.5vw, 4rem);
-        --section-pad-x: clamp(1.5rem, 4vw, 4rem);
+        --gap-grid: clamp(1.75rem, 4.5cqi, 4rem);
+        --gap-gallery-sm: clamp(0.5rem, 1.1cqi, 0.85rem);
+        --gap-gallery-md: clamp(0.75rem, 1.5cqi, 1.25rem);
+        --deck-max-width: 75rem; --frame-inset: clamp(0.75rem, 2.3%, 2rem); --section-pad-y: clamp(2rem, 4.5cqi, 4rem);
+        --section-pad-x: clamp(1.5rem, 4cqi, 4rem);
         --container-max: 75rem; --radius-none: 0px;
         --radius-icon: 0.625rem;
         --radius-pill: 9999px;
         --ratio-card-portrait: 3 / 4;
         --ratio-card-tall: 2.3 / 3.2;
-        --dot-size: clamp(0.5rem, 0.85vw, 0.75rem); --surface-bg: var(--color-neutral-0);
+        --dot-size: clamp(0.5rem, 0.85cqi, 0.75rem); --surface-bg: var(--color-neutral-0);
         --text-display: var(--color-crimson-900);
         --text-primary: color-mix(in srgb, var(--color-crimson-900) 80%, var(--color-neutral-0));
         --text-meta-color: var(--color-crimson-900);

@@ -117,12 +117,12 @@
       }
 
       .skills__list {
-        margin: clamp(1rem, 2vw, 1.5rem) 0 0;
+        margin: clamp(1rem, 2cqi, 1.5rem) 0 0;
         padding: 0 0 0 var(--space-5);
         display: flex;
         flex-direction: column;
         gap: 0.35rem;
-        font-size: clamp(1rem, 1.35vw, 1.25rem);
+        font-size: clamp(1rem, 1.35cqi, 1.25rem);
         line-height: 1.45;
         color: var(--text-primary);
 
@@ -157,8 +157,8 @@
         gap: var(--gap-inline-sm);
       }
       .tool-tile {
-        width: clamp(56px, 5vw, 72px);
-        height: clamp(56px, 5vw, 72px);
+        width: clamp(56px, 5cqi, 72px);
+        height: clamp(56px, 5cqi, 72px);
         border-radius: 14px;
         overflow: hidden;
         & picture, & img { width: 100%; height: 100%; object-fit: cover; }
@@ -299,14 +299,14 @@
         width: 100%;
         display: flex;
         flex-direction: column;
-        gap: clamp(1.25rem, 2.5vw, 2rem);
+        gap: clamp(1.25rem, 2.5cqi, 2rem);
       }
       .collab__row {
         display: flex;
         flex-wrap: wrap;
         align-items: center;
         justify-content: center;
-        gap: clamp(1rem, 2.8vw, 2.5rem);
+        gap: clamp(1rem, 2.8cqi, 2.5rem);
       }
       .collab__tile {
         min-width: 120px;
@@ -384,11 +384,11 @@
       .contact__copy {
         display: flex;
         flex-direction: column;
-        justify-content: flex-start; padding: clamp(3rem, 7vw, 5.5rem) calc(var(--frame-inset) + clamp(1rem, 3vw, 2.5rem)) var(--space-8) clamp(2rem, 4.5vw, 3.5rem);
+        justify-content: flex-start; padding: clamp(3rem, 7cqi, 5.5rem) calc(var(--frame-inset) + clamp(1rem, 3cqi, 2.5rem)) var(--space-8) clamp(2rem, 4.5cqi, 3.5rem);
         gap: var(--space-6);
       }
       .contact__title {
-        font-size: clamp(2.5rem, 5.2vw, 4.25rem);
+        font-size: clamp(2.5rem, 5.2cqi, 4.25rem);
         line-height: 1.02;
       }
       .contact__list {
@@ -396,10 +396,6 @@
         flex-direction: column;
         gap: var(--space-4);
       }
-      .contact__list {
-    align-items: center;
-  }
-
   .contact__item {
         display: inline-flex;
         align-items: center;
@@ -495,7 +491,7 @@
     grid-template-columns: 1fr;
   }
 }
-#about .section__body { padding-block: clamp(1.5rem, 3vw, 2.5rem); }
+#about .section__body { padding-block: clamp(1.5rem, 3cqi, 2.5rem); }
 
 #about .dots span { background: #6b080a; }
 
@@ -509,7 +505,7 @@
 }
 
 .portfolio__grid {
-  gap: clamp(0.65rem, 1.2vw, 1rem);
+  gap: clamp(0.65rem, 1.2cqi, 1rem);
 }
 
 .portfolio__grid .card {
@@ -521,7 +517,7 @@
 .collab__tile--momoyo { color: #e91e63; font-weight: 800; }
 .collab__tile--jete { color: #f59e0b; font-weight: 800; }
 .collab__row {
-  gap: clamp(1.25rem, 3vw, 2.75rem);
+  gap: clamp(1.25rem, 3cqi, 2.75rem);
 }
 
 .collab__tile {
@@ -554,28 +550,28 @@
 .card { border: none; box-shadow: none; overflow: hidden; border-radius: 6px; }
 
 #skills .section__title {
-  font-size: clamp(2.75rem, 5vw, 4.25rem);
+  font-size: clamp(2.75rem, 5cqi, 4.25rem);
   line-height: 1.02;
 }
 
 .skills__list {
-  font-size: clamp(1.1rem, 1.5vw, 1.4rem);
+  font-size: clamp(1.1rem, 1.5cqi, 1.4rem);
   line-height: 1.65;
   gap: 0.45rem;
 }
 
 .skills__label {
-  font-size: clamp(0.95rem, 1.25vw, 1.15rem);
+  font-size: clamp(0.95rem, 1.25cqi, 1.15rem);
   letter-spacing: 0.08em;
 }
 
 .skills__icons {
-  gap: clamp(0.85rem, 1.5vw, 1.25rem);
+  gap: clamp(0.85rem, 1.5cqi, 1.25rem);
 }
 
 .tool-tile {
-  width: clamp(64px, 5.5vw, 80px);
-  height: clamp(64px, 5.5vw, 80px);
+  width: clamp(64px, 5.5cqi, 80px);
+  height: clamp(64px, 5.5cqi, 80px);
 }
 .collab__row {
   justify-content: space-between;
@@ -660,14 +656,14 @@
   display: flex;
   flex-direction: column;
   align-items: stretch;
-  gap: clamp(1.75rem, 3vw, 2.5rem);
+  gap: clamp(1.75rem, 3cqi, 2.5rem);
 }
 
 #skills .skills__list {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
-  gap: clamp(0.75rem, 1.5vw, 1.1rem);
-  margin-top: clamp(1rem, 2vw, 1.5rem);
+  gap: clamp(0.75rem, 1.5cqi, 1.1rem);
+  margin-top: clamp(1rem, 2cqi, 1.5rem);
 }
 
 #skills .skills__list li {
@@ -680,10 +676,10 @@
   border-radius: 10px;
 }
 
-#skills .skills__stack { display: flex; flex-wrap: wrap; justify-content: flex-start; align-items: center; gap: clamp(2rem, 5vw, 4rem); }
+#skills .skills__stack { display: flex; flex-wrap: wrap; justify-content: flex-start; align-items: center; gap: clamp(2rem, 5cqi, 4rem); }
 
 @container section (max-width: 760px) {
-  #skills .skills__stack { display: flex; flex-wrap: wrap; justify-content: flex-start; align-items: center; gap: clamp(2rem, 5vw, 4rem); }
+  #skills .skills__stack { display: flex; flex-wrap: wrap; justify-content: flex-start; align-items: center; gap: clamp(2rem, 5cqi, 4rem); }
 }
 #skills .skills__icons { justify-content: flex-start; flex-wrap: wrap; }
 
@@ -713,23 +709,23 @@
 }
 #skills .skills__icons {
   flex-wrap: wrap;
-  gap: clamp(0.6rem, 1.1vw, 1rem);
+  gap: clamp(0.6rem, 1.1cqi, 1rem);
 }
 
 #skills .tool-tile {
-  width: clamp(52px, 4.8vw, 68px);
-  height: clamp(52px, 4.8vw, 68px);
+  width: clamp(52px, 4.8cqi, 68px);
+  height: clamp(52px, 4.8cqi, 68px);
 }
 
 .portfolio .section__body {
-  gap: clamp(1.5rem, 3vw, 2.25rem);
+  gap: clamp(1.5rem, 3cqi, 2.25rem);
 }
 .contact__icon { border-radius: 10px; }
 
-@media (min-width: 768px) { .contact__title { white-space: nowrap; } }
+@media (min-width: 768px) { .contact__title { white-space: nowrap; font-size: clamp(2.1rem, 3.6cqi, 3.25rem); } }
 
-#skills .skills__list { margin-top: clamp(1.75rem, 3.5vw, 2.75rem); }
-#skills .skills__grid { gap: clamp(2.25rem, 4.5vw, 3.5rem); }
+#skills .skills__list { margin-top: clamp(1.75rem, 3.5cqi, 2.75rem); }
+#skills .skills__grid { gap: clamp(2.25rem, 4.5cqi, 3.5rem); }
 
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {
@@ -769,7 +765,7 @@
   }
 }
 
-@media (max-width: 300px) {
+@container (max-width: 300px) {
   .section {
     --frame-inset: 6px;
     overflow-x: clip;
@@ -787,18 +783,18 @@
   }
 
   .hero__script {
-    font-size: clamp(2.2rem, 16vw, 4.2rem);
+    font-size: clamp(2.2rem, 16cqi, 4.2rem);
   }
 
   .hero__sub {
-    font-size: clamp(0.75rem, 5vw, 1.125rem);
+    font-size: clamp(0.75rem, 5cqi, 1.125rem);
   }
 
   .section__title,
   #skills .section__title,
   .portfolio__title,
   .contact__title {
-    font-size: clamp(0.95rem, 8vw, 2rem);
+    font-size: clamp(0.95rem, 8cqi, 2rem);
     overflow-wrap: normal;
     text-align: center;
   }
