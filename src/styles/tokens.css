@@ -1,0 +1,123 @@
+@layer tokens {
+      :root {
+        --color-crimson-900: #700607;
+        --color-crimson-800: #7a0000;
+        --color-crimson-500: #be5552;
+        --color-crimson-muted: #866669;
+
+        --color-cream-100: #fffde8;
+        --color-cream-200: #f8f8df;
+        --color-cream-300: #fff3dc;
+        --color-cream-400: #f4e7d1;
+
+        --color-neutral-0: #fefefe;
+        --color-neutral-200: #cabcbe;
+        --color-neutral-1000: #000000;
+
+        --font-script: "Yellowtail", cursive;
+        --font-display: "Playfair Display", Georgia, serif;
+        --font-label: "Montserrat", sans-serif;
+        --font-body: "DM Sans", system-ui, sans-serif;
+
+        --text-hero-script: clamp(4.2rem, 12vw, 9.5rem);
+        --text-hero-sub: clamp(1.125rem, 2.8vw, 2.25rem);
+        --text-display-xl: clamp(2.35rem, 5.2vw, 4.5rem);
+        --text-display-sub: clamp(0.95rem, 1.5vw, 1.25rem);
+        --text-platform-label: clamp(0.8rem, 1.15vw, 1rem);
+        --text-heading-sm: clamp(0.95rem, 1.35vw, 1.2rem);
+        --text-body: clamp(0.9375rem, 1.08vw, 1.0625rem);
+        --text-meta: clamp(0.6875rem, 0.8vw, 0.75rem);
+
+        --weight-regular: 400;
+        --weight-medium: 500;
+        --weight-semibold: 600;
+        --weight-bold: 700;
+        --weight-extrabold: 800;
+
+        --leading-none: 0.88;
+        --leading-tight: 1.06;
+        --leading-body: 1.62;
+        --leading-meta: 1.2;
+
+        --tracking-tight: -0.02em;
+        --tracking-label: 0.09em;
+        --tracking-meta: 0.14em;
+
+        --space-1: 0.25rem;
+        --space-2: 0.5rem;
+        --space-3: 0.75rem;
+        --space-4: 1rem;
+        --space-5: 1.25rem;
+        --space-6: 1.5rem;
+        --space-8: 2rem;
+        --space-10: 2.5rem;
+        --space-12: 3rem;
+        --space-16: 4rem;
+
+        --gap-inline-xs: var(--space-2);
+        --gap-inline-sm: var(--space-3);
+        --gap-stack-sm: var(--space-4);
+        --gap-stack-md: var(--space-6);
+        --gap-grid: clamp(1.75rem, 4.5vw, 4rem);
+        --gap-gallery-sm: clamp(0.5rem, 1.1vw, 0.85rem);
+        --gap-gallery-md: clamp(0.75rem, 1.5vw, 1.25rem);
+        --deck-max-width: 75rem; --frame-inset: clamp(0.75rem, 2.3%, 2rem); --section-pad-y: clamp(2rem, 4.5vw, 4rem);
+        --section-pad-x: clamp(1.5rem, 4vw, 4rem);
+        --container-max: 75rem; --radius-none: 0px;
+        --radius-icon: 0.625rem;
+        --radius-pill: 9999px;
+        --ratio-card-portrait: 3 / 4;
+        --ratio-card-tall: 2.3 / 3.2;
+        --dot-size: clamp(0.5rem, 0.85vw, 0.75rem); --surface-bg: var(--color-neutral-0);
+        --text-display: var(--color-crimson-900);
+        --text-primary: color-mix(in srgb, var(--color-crimson-900) 80%, var(--color-neutral-0));
+        --text-meta-color: var(--color-crimson-900);
+        --border-frame: color-mix(in srgb, var(--color-crimson-900) 32%, var(--color-neutral-0));
+        --indicator-color: var(--color-crimson-900);
+      }
+
+      @supports (color: color(display-p3 0 0 0)) {
+        @media (color-gamut: p3) {
+          :root {
+            --color-crimson-900: color(display-p3 0.41 0.03 0.04);
+            --color-crimson-800: color(display-p3 0.45 0.02 0.02);
+          }
+        }
+      }
+
+      [data-theme="crimson"] {
+        --surface-bg: var(--color-crimson-800);
+        --text-display: var(--color-cream-300);
+        --text-primary: var(--color-cream-400);
+        --text-meta-color: var(--color-cream-300);
+        --border-frame: color-mix(in srgb, var(--color-cream-300) 48%, transparent);
+        --indicator-color: var(--color-cream-300);
+      }
+
+      [data-theme="overlay"] {
+        --surface-bg: var(--color-neutral-1000);
+        --text-display: var(--color-cream-100);
+        --text-primary: var(--color-cream-200);
+        --text-meta-color: var(--color-cream-100);
+        --border-frame: color-mix(in srgb, var(--color-cream-100) 35%, transparent);
+        --indicator-color: var(--color-cream-100);
+      }
+    }
+
+    @layer base {
+      body {
+        font-family: var(--font-body);
+        font-size: var(--text-body);
+        line-height: var(--leading-body);
+        color: var(--text-primary);
+        background: #141010;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        *, *::before, *::after {
+          animation-duration: 0.01ms !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+    }
